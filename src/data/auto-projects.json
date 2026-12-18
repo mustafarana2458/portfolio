@@ -10,12 +10,12 @@
       "github": "https://github.com/mustafarana2458/monthly-budget",
       "language": "TypeScript",
       "topics": [],
-      "pushedAt": "2026-12-11T08:09:00Z",
+      "pushedAt": "2026-12-17T14:51:00Z",
       "summary": {
-        "intro": "Plan → Track → Compare. A browser-only budget app (React + Vite + TypeScript + Tailwind). Data is stored in localStorage only: no backend, no login. Installable as an app on Android and iPhone, and works offline.",
+        "intro": "Plan → Track → Compare. A budget app (React + Vite + TypeScript + Tailwind) with accounts and cloud sync (Node + Fastify + Better Auth + Drizzle + Postgres in server/). Each device keeps a local copy, so it works offline and syncs in the background. Installable as an app on Android and iPhone.",
         "features": []
       },
-      "color": "#A6DDCC",
+      "color": "#5EC2A3",
       "colorSource": "screenshot",
       "media": {
         "image": "/images/projects/auto/monthly-budget.jpg",
@@ -28,10 +28,10 @@
             "caption": "Further down the page"
           }
         ],
-        "extractedColor": "#A6DDCC"
+        "extractedColor": "#5EC2A3"
       },
-      "capturedAt": "2026-12-11T19:40:36.748Z",
-      "capturedPushedAt": "2026-12-11T08:09:00Z",
+      "capturedAt": "2026-12-18T09:41:07.326Z",
+      "capturedPushedAt": "2026-12-17T14:51:00Z",
       "homepageCaptured": "https://monthly-budget-lyart.vercel.app/"
     },
     {
